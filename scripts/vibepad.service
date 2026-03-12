@@ -1,0 +1,17 @@
+[Unit]
+Description=VibePad - USB Gamepad to Keyboard Mapper
+Documentation=https://github.com/chippr-robotics/vibe-pad
+After=multi-user.target
+Wants=systemd-udevd.service
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/python3 -m vibepad.cli start --web
+Restart=on-failure
+RestartSec=5
+# Uncomment and adjust for specific user:
+# User=youruser
+# Group=input
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vibepad"
+version = "1.0.0"
+description = "USB Gamepad to Keyboard Mapper for Ubuntu - works across terminal, web, and VS Code"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = [
+    "evdev>=1.6",
+    "flask>=3.0",
+]
+
+[project.optional-dependencies]
+xdotool = ["pynput>=1.7"]
+
+[project.scripts]
+vibepad = "vibepad.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["vibepad*"]

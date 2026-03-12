@@ -1,0 +1,31 @@
+{
+  "name": "default",
+  "description": "Default gamepad mapping - arrows, common keys",
+  "mappings": {
+    "A": "enter",
+    "B": "escape",
+    "X": "backspace",
+    "Y": "space",
+    "LB": "ctrl+shift+tab",
+    "RB": "ctrl+tab",
+    "LT": "ctrl",
+    "RT": "shift",
+    "Start": "ctrl+shift+p",
+    "Select": "ctrl+p",
+    "Guide": "super",
+    "DPad-Up": "up",
+    "DPad-Down": "down",
+    "DPad-Left": "left",
+    "DPad-Right": "right",
+    "LStick-Up": "pageup",
+    "LStick-Down": "pagedown",
+    "LStick-Left": "home",
+    "LStick-Right": "end",
+    "RStick-Up": "ctrl+up",
+    "RStick-Down": "ctrl+down",
+    "RStick-Left": "ctrl+left",
+    "RStick-Right": "ctrl+right",
+    "L3": "ctrl+z",
+    "R3": "ctrl+y"
+  }
+}

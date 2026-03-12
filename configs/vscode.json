@@ -1,0 +1,31 @@
+{
+  "name": "vscode",
+  "description": "VS Code navigation and editing",
+  "mappings": {
+    "A": "enter",
+    "B": "escape",
+    "X": "backspace",
+    "Y": "ctrl+shift+p",
+    "LB": "ctrl+shift+tab",
+    "RB": "ctrl+tab",
+    "LT": "ctrl",
+    "RT": "shift",
+    "Start": "ctrl+shift+p",
+    "Select": "ctrl+p",
+    "Guide": "ctrl+b",
+    "DPad-Up": "up",
+    "DPad-Down": "down",
+    "DPad-Left": "left",
+    "DPad-Right": "right",
+    "LStick-Up": "alt+up",
+    "LStick-Down": "alt+down",
+    "LStick-Left": "ctrl+shift+e",
+    "LStick-Right": "ctrl+shift+f",
+    "RStick-Up": "ctrl+pageup",
+    "RStick-Down": "ctrl+pagedown",
+    "RStick-Left": "ctrl+left",
+    "RStick-Right": "ctrl+right",
+    "L3": "ctrl+z",
+    "R3": "ctrl+shift+z"
+  }
+}

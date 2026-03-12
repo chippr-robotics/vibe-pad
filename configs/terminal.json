@@ -1,0 +1,31 @@
+{
+  "name": "terminal",
+  "description": "Terminal navigation and control",
+  "mappings": {
+    "A": "enter",
+    "B": "ctrl+c",
+    "X": "backspace",
+    "Y": "tab",
+    "LB": "ctrl+shift+tab",
+    "RB": "ctrl+tab",
+    "LT": "ctrl",
+    "RT": "shift",
+    "Start": "ctrl+shift+t",
+    "Select": "ctrl+r",
+    "Guide": "ctrl+d",
+    "DPad-Up": "up",
+    "DPad-Down": "down",
+    "DPad-Left": "left",
+    "DPad-Right": "right",
+    "LStick-Up": "pageup",
+    "LStick-Down": "pagedown",
+    "LStick-Left": "home",
+    "LStick-Right": "end",
+    "RStick-Up": "ctrl+shift+up",
+    "RStick-Down": "ctrl+shift+down",
+    "RStick-Left": "alt+b",
+    "RStick-Right": "alt+f",
+    "L3": "ctrl+z",
+    "R3": "ctrl+l"
+  }
+}

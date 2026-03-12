@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VibePad - Gamepad Key Mapper</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>&#127918; VibePad</h1>
+      <p class="subtitle">USB Gamepad &rarr; Keyboard Mapper</p>
+      <div id="status-bar" class="status-bar">
+        <span id="status-dot" class="dot dot-inactive"></span>
+        <span id="status-text">Connecting...</span>
+      </div>
+    </header>
+
+    <main>
+      <!-- Gamepads Section -->
+      <section class="card">
+        <h2>Connected Gamepads</h2>
+        <div id="gamepads-list" class="gamepads-list">
+          <p class="muted">Scanning...</p>
+        </div>
+        <button class="btn btn-secondary" onclick="refreshGamepads()">Refresh</button>
+      </section>
+
+      <!-- Profile Section -->
+      <section class="card">
+        <h2>Mapping Profiles</h2>
+        <div class="profile-controls">
+          <select id="profile-select" onchange="loadProfile(this.value)">
+            <option value="">-- Select Profile --</option>
+          </select>
+          <button class="btn btn-primary" onclick="activateProfile()">Activate</button>
+          <button class="btn btn-secondary" onclick="showNewProfileDialog()">New Profile</button>
+        </div>
+        <div id="active-profile-badge" class="badge"></div>
+      </section>
+
+      <!-- Mapping Editor -->
+      <section class="card" id="mapping-editor" style="display:none">
+        <h2>Edit Mappings: <span id="editor-profile-name"></span></h2>
+        <p class="muted" id="editor-description"></p>
+        <table class="mapping-table">
+          <thead>
+            <tr>
+              <th>Gamepad Input</th>
+              <th>Keyboard Mapping</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="mapping-rows"></tbody>
+        </table>
+        <div class="editor-actions">
+          <button class="btn btn-secondary" onclick="addMappingRow()">+ Add Mapping</button>
+          <button class="btn btn-primary" onclick="saveProfile()">Save Profile</button>
+        </div>
+      </section>
+
+      <!-- Live Monitor -->
+      <section class="card">
+        <h2>Live Input Monitor</h2>
+        <div id="live-monitor" class="live-monitor">
+          <p class="muted">Waiting for gamepad input...</p>
+        </div>
+        <button class="btn btn-secondary" onclick="clearMonitor()">Clear</button>
+      </section>
+    </main>
+
+    <!-- New Profile Dialog -->
+    <div id="new-profile-dialog" class="dialog-overlay" style="display:none">
+      <div class="dialog">
+        <h3>Create New Profile</h3>
+        <label>Profile Name:
+          <input type="text" id="new-profile-name" placeholder="my-profile">
+        </label>
+        <label>Template:
+          <select id="new-profile-template">
+            <option value="">Blank</option>
+            <option value="default">Default</option>
+            <option value="vscode">VS Code</option>
+            <option value="terminal">Terminal</option>
+          </select>
+        </label>
+        <div class="dialog-actions">
+          <button class="btn btn-primary" onclick="createProfile()">Create</button>
+          <button class="btn btn-secondary" onclick="hideNewProfileDialog()">Cancel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
